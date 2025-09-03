@@ -1,0 +1,108 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Charles",
+      "email": "charles@example.com",
+      "password": "charles123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "John Doe",
+      "email": "john@example.com",
+      "password": "john123",
+      "role": "user"
+    },
+    {
+      "id": "639b",
+      "name": "Bhuvaneswari",
+      "email": "bhuvana@example.com",
+      "password": "bhuvana123",
+      "role": "admin"
+    },
+    {
+      "id": "f3a6",
+      "name": "sanjith kumar",
+      "email": "sanjith@gmail.com",
+      "password": "12345678",
+      "role": "user"
+    },
+    {
+      "id": "68ed",
+      "name": "manu",
+      "email": "m@gmail.com",
+      "password": "1234",
+      "role": "admin"
+    }
+  ],
+  "courses": [
+    {
+      "title": "Python DS",
+      "description": "Data Science with Python",
+      "price": "399",
+      "image": "http://127.0.0.1:5500/CMS/images/python.png",
+      "id": "2"
+    },
+    {
+      "title": "React Fundamentals",
+      "description": "React JS from Scartch",
+      "price": "399",
+      "image": "http://127.0.0.1:5500/CMS/images/react.png",
+      "id": "3"
+    },
+    {
+      "title": "Database Management",
+      "description": "Learn SQL & NoSQL databases",
+      "price": "189",
+      "image": "http://127.0.0.1:5500/CMS/images/dbms.png",
+      "id": "4"
+    },
+    {
+      "id": "5",
+      "title": "Testing Course",
+      "description": "Course  in the test flight",
+      "price": "186",
+      "image": "images/angular.png"
+    },
+    {
+      "id": "6",
+      "title": "Flutter",
+      "description": "Flutter used for iOS and Android",
+      "price": "499",
+      "image": "images/flutter.png"
+    }
+  ],
+  "cart": [
+    {
+      "id": "4",
+      "title": "Database Management",
+      "price": 189,
+      "quantity": 1
+    },
+    {
+      "id": "3",
+      "title": "React Fundamentals",
+      "price": 399,
+      "quantity": 1
+    },
+    {
+      "id": 2,
+      "title": "Python DS",
+      "price": 399,
+      "quantity": 1
+    },
+    {
+      "id": 5,
+      "title": "Testing Course",
+      "price": 186,
+      "quantity": 1
+    },
+    {
+      "id": 6,
+      "title": "Flutter",
+      "price": 499,
+      "quantity": 1
+    }
+  ]
+}
